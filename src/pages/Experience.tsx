@@ -30,7 +30,7 @@ export default function Experience() {
         <li>HP Self-Maintainer</li>
         <li>Transportation of lithium batteries</li>
         <li>Apple Certified Support Technician</li>
-        <li>Apple Certified Repair Technician – in progress</li>
+        <li>Apple Certified Repair Technician</li>
       </ul>
       <h2 className="mt-4">Capstone Project</h2>
       <p>
