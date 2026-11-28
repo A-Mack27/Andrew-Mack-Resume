@@ -18,13 +18,6 @@ export default function Experience() {
         • Balanced multiple simultaneous support tasks with accuracy, documentation, and attention to detail<br />
         • Organized and recabled district mobile laptop carts and managed cables across the district</li>
       </ul>
-      <ul className="content-list mb-4">
-        <li><strong>WinCo Foods</strong>, Eagle, ID 83616 | March - May 2026</li>
-        <li><strong>Jimmy John's</strong>, GCU Campus, Phoenix, AZ 85017 | Seasonal 2024, 2025</li>
-        <li><strong>Noodles and Company</strong>, Centennial, CO 80121 | Seasonal 2020, 2021, 2022, 2024</li>
-        <li><strong>Great Harvest Bread Company</strong>, Greenwood Village, CO 80121 | Seasonal 2023</li>
-        <li><strong>I Heart Mac & Cheese</strong>, Highlands Ranch, CO 80129 | Seasonal 2021, 2022</li>
-      </ul>
       <h2 className="mt-4">Certifications</h2>
       <ul className="content-list mb-4">
         <li>HP Self-Maintainer</li>
@@ -50,6 +43,14 @@ export default function Experience() {
         <li>Operation Christmas Child</li>
         <li>Bass guitarist at event of 300+ attendees</li>
         <li>Bass guitarist as South Fellowship (CO), Calvary Church Gillette (WY), and Calvary Chapel Eagle (ID)</li>
+      </ul>
+      <h2 className="mt-4">Other Work Experience</h2>
+      <ul className="content-list mb-4">
+        <li><strong>WinCo Foods</strong>, Eagle, ID 83616 | March - May 2026</li>
+        <li><strong>Jimmy John's</strong>, GCU Campus, Phoenix, AZ 85017 | Seasonal 2024, 2025</li>
+        <li><strong>Noodles and Company</strong>, Centennial, CO 80121 | Seasonal 2020, 2021, 2022, 2024</li>
+        <li><strong>Great Harvest Bread Company</strong>, Greenwood Village, CO 80121 | Seasonal 2023</li>
+        <li><strong>I Heart Mac & Cheese</strong>, Highlands Ranch, CO 80129 | Seasonal 2021, 2022</li>
       </ul>
       <h2>References</h2>
       <p>References available upon request</p>
